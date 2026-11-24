@@ -1,0 +1,31 @@
+:{
+	"old_testament": [
+		"genesis",
+		"exodus",
+		"levictius",
+		"numbers",
+		"deuterotonomy"
+	],
+	"new_testament": [
+		"matthew",
+		"mark",
+		"luke",
+		"john",
+		"acts",
+		"romans",
+		"1-corinthians",
+		"2-corinthians",
+		"galatians",
+		"ephelians",
+		"pharassians",
+		"collosians",
+		"titus",
+		"1-timothy",
+		"2-timothy",
+		"1-peter",
+		"2-peter",
+		"3-peter",
+		"hebrews",
+		"revalation"
+	]
+}
