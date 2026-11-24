@@ -1,0 +1,259 @@
+{
+  "book": "Joshua",
+  "req_alias": "joshua",
+  "chapter": 15,
+  "contents": [
+    {
+      "verse": 1,
+      "line": "The lot for the tribe of the children of Judah according to their families was to the border of Edom, even to the wilderness of Zin southward, at the uttermost part of the south."
+    },
+    {
+      "verse": 2,
+      "line": "Their south border was from the uttermost part of the Salt Sea, from the bay that looks southward;"
+    },
+    {
+      "verse": 3,
+      "line": "and it went out southward of the ascent of Akrabbim, and passed along to Zin, and went up by the south of Kadesh Barnea, and passed along by Hezron, went up to Addar, and turned about to Karka;"
+    },
+    {
+      "verse": 4,
+      "line": "and it passed along to Azmon, went out at the brook of Egypt; and the border ended at the sea. This shall be your south border."
+    },
+    {
+      "verse": 5,
+      "line": "The east border was the Salt Sea, even to the end of the Jordan. The border of the north quarter was from the bay of the sea at the end of the Jordan."
+    },
+    {
+      "verse": 6,
+      "line": "The border went up to Beth Hoglah, and passed along by the north of Beth Arabah; and the border went up to the stone of Bohan the son of Reuben."
+    },
+    {
+      "verse": 7,
+      "line": "The border went up to Debir from the valley of Achor, and so northward, looking toward Gilgal, that is over against the ascent of Adummim, which is on the south side of the river. The border passed along to the waters of En Shemesh, and ended at En Rogel."
+    },
+    {
+      "verse": 8,
+      "line": "The border went up by the valley of the son of Hinnom to the side of the Jebusite southward (the same is Jerusalem); and the border went up to the top of the mountain that lies before the valley of Hinnom westward, which is at the farthest part of the valley of Rephaim northward."
+    },
+    {
+      "verse": 9,
+      "line": "The border extended from the top of the mountain to the spring of the waters of Nephtoah, and went out to the cities of Mount Ephron; and the border extended to Baalah (the same is Kiriath Jearim);"
+    },
+    {
+      "verse": 10,
+      "line": "and the border turned about from Baalah westward to Mount Seir, and passed along to the side of Mount Jearim on the north (the same is Chesalon), and went down to Beth Shemesh, and passed along by Timnah;"
+    },
+    {
+      "verse": 11,
+      "line": "and the border went out to the side of Ekron northward; and the border extended to Shikkeron, and passed along to Mount Baalah, and went out at Jabneel; and the goings out of the border were at the sea."
+    },
+    {
+      "verse": 12,
+      "line": "The west border was to the shore of the great sea. This is the border of the children of Judah according to their families."
+    },
+    {
+      "verse": 13,
+      "line": "To Caleb the son of Jephunneh he gave a portion among the children of Judah, according to the commandment of Yahweh to Joshua, even Kiriath Arba, named after the father of Anak (the same is Hebron)."
+    },
+    {
+      "verse": 14,
+      "line": "Caleb drove out the three sons of Anak: Sheshai, and Ahiman, and Talmai, the children of Anak."
+    },
+    {
+      "verse": 15,
+      "line": "He went up against the inhabitants of Debir: now the name of Debir before was Kiriath Sepher."
+    },
+    {
+      "verse": 16,
+      "line": "Caleb said, “He who strikes Kiriath Sepher, and takes it, to him will I give Achsah my daughter as wife.”"
+    },
+    {
+      "verse": 17,
+      "line": "Othniel the son of Kenaz, the brother of Caleb, took it: and he gave him Achsah his daughter as wife."
+    },
+    {
+      "verse": 18,
+      "line": "It happened, when she came, that she had him ask her father fore a field. She got off of her donkey, and Caleb said, “What do you want?”"
+    },
+    {
+      "verse": 19,
+      "line": "She said, “Give me a blessing. Because you have set me in the land of the South, give me also springs of water.” He gave her the upper springs and the lower springs."
+    },
+    {
+      "verse": 20,
+      "line": "This is the inheritance of the tribe of the children of Judah according to their families."
+    },
+    {
+      "verse": 21,
+      "line": "The farthest cities of the tribe of the children of Judah toward the border of Edom in the South were Kabzeel, Eder, Jagur,"
+    },
+    {
+      "verse": 22,
+      "line": "Kinah, Dimonah, Adadah,"
+    },
+    {
+      "verse": 23,
+      "line": "Kedesh, Hazor, Ithnan,"
+    },
+    {
+      "verse": 24,
+      "line": "Ziph, Telem, Bealoth,"
+    },
+    {
+      "verse": 25,
+      "line": "Hazor Hadattah, Kerioth Hezron (the same is Hazor),"
+    },
+    {
+      "verse": 26,
+      "line": "Amam, Shema, Moladah,"
+    },
+    {
+      "verse": 27,
+      "line": "Hazar Gaddah, Heshmon, Beth Pelet,"
+    },
+    {
+      "verse": 28,
+      "line": "Hazar Shual, Beersheba, Biziothiah,"
+    },
+    {
+      "verse": 29,
+      "line": "Baalah, Iim, Ezem,"
+    },
+    {
+      "verse": 30,
+      "line": "Eltolad, Chesil, Hormah,"
+    },
+    {
+      "verse": 31,
+      "line": "Ziklag, Madmannah, Sansannah,"
+    },
+    {
+      "verse": 32,
+      "line": "Lebaoth, Shilhim, Ain, and Rimmon. All the cities are twenty-nine, with their villages."
+    },
+    {
+      "verse": 33,
+      "line": "In the lowland, Eshtaol, Zorah, Ashnah,"
+    },
+    {
+      "verse": 34,
+      "line": "Zanoah, En Gannim, Tappuah, Enam,"
+    },
+    {
+      "verse": 35,
+      "line": "Jarmuth, Adullam, Socoh, Azekah,"
+    },
+    {
+      "verse": 36,
+      "line": "Shaaraim, Adithaim and Gederah (or Gederothaim); fourteen cities with their villages."
+    },
+    {
+      "verse": 37,
+      "line": "Zenan, Hadashah, Migdal Gad,"
+    },
+    {
+      "verse": 38,
+      "line": "Dilean, Mizpeh, Joktheel,"
+    },
+    {
+      "verse": 39,
+      "line": "Lachish, Bozkath, Eglon,"
+    },
+    {
+      "verse": 40,
+      "line": "Cabbon, Lahmam, Chitlish,"
+    },
+    {
+      "verse": 41,
+      "line": "Gederoth, Beth Dagon, Naamah, and Makkedah; sixteen cities with their villages."
+    },
+    {
+      "verse": 42,
+      "line": "Libnah, Ether, Ashan,"
+    },
+    {
+      "verse": 43,
+      "line": "Iphtah, Ashnah, Nezib,"
+    },
+    {
+      "verse": 44,
+      "line": "Keilah, Achzib, and Mareshah; nine cities with their villages."
+    },
+    {
+      "verse": 45,
+      "line": "Ekron, with its towns and its villages;"
+    },
+    {
+      "verse": 46,
+      "line": "from Ekron even to the sea, all that were by the side of Ashdod, with their villages."
+    },
+    {
+      "verse": 47,
+      "line": "Ashdod, its towns and its villages; Gaza, its towns and its villages; to the brook of Egypt, and the great sea with its coastline."
+    },
+    {
+      "verse": 48,
+      "line": "In the hill country, Shamir, Jattir, Socoh,"
+    },
+    {
+      "verse": 49,
+      "line": "Dannah, Kiriath Sannah (which is Debir),"
+    },
+    {
+      "verse": 50,
+      "line": "Anab, Eshtemoh, Anim,"
+    },
+    {
+      "verse": 51,
+      "line": "Goshen, Holon, and Giloh; eleven cities with their villages."
+    },
+    {
+      "verse": 52,
+      "line": "Arab, Dumah, Eshan,"
+    },
+    {
+      "verse": 53,
+      "line": "Janim, Beth Tappuah, Aphekah,"
+    },
+    {
+      "verse": 54,
+      "line": "Humtah, Kiriath Arba (the same is Hebron), and Zior; nine cities with their villages."
+    },
+    {
+      "verse": 55,
+      "line": "Maon, Carmel, Ziph, Jutah,"
+    },
+    {
+      "verse": 56,
+      "line": "Jezreel, Jokdeam, Zanoah,"
+    },
+    {
+      "verse": 57,
+      "line": "Kain, Gibeah, and Timnah; ten cities with their villages."
+    },
+    {
+      "verse": 58,
+      "line": "Halhul, Beth Zur, Gedor,"
+    },
+    {
+      "verse": 59,
+      "line": "Maarath, Beth Anoth, and Eltekon; six cities with their villages."
+    },
+    {
+      "verse": 60,
+      "line": "Kiriath Baal (the same is Kiriath Jearim), and Rabbah; two cities with their villages."
+    },
+    {
+      "verse": 61,
+      "line": "In the wilderness, Beth Arabah, Middin, Secacah,"
+    },
+    {
+      "verse": 62,
+      "line": "Nibshan, the City of Salt, and En Gedi; six cities with their villages."
+    },
+    {
+      "verse": 63,
+      "line": "As for the Jebusites, the inhabitants of Jerusalem, the children of Judah couldn’t drive them out; but the Jebusites live with the children of Judah at Jerusalem to this day."
+    }
+  ]
+}

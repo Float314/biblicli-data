@@ -1,0 +1,363 @@
+{
+  "book": "Numbers",
+  "req_alias": "numbers",
+  "chapter": 7,
+  "contents": [
+    {
+      "verse": 1,
+      "line": "It happened on the day that Moses had finished setting up the tabernacle, and had anointed it and sanctified it, with all its furniture, and the altar with all its vessels, and had anointed and sanctified them;"
+    },
+    {
+      "verse": 2,
+      "line": "that the princes of Israel, the heads of their fathers’ houses, offered. These were the princes of the tribes. These are they who were over those who were numbered:"
+    },
+    {
+      "verse": 3,
+      "line": "and they brought their offering before Yahweh, six covered wagons, and twelve oxen; a wagon for every two of the princes, and for each one an ox: and they presented them before the tabernacle."
+    },
+    {
+      "verse": 4,
+      "line": "Yahweh spoke to Moses, saying,"
+    },
+    {
+      "verse": 5,
+      "line": "“Accept these from them, that they may be used in doing the service of the Tent of Meeting; and you shall give them to the Levites, to every man according to his service.”"
+    },
+    {
+      "verse": 6,
+      "line": "Moses took the wagons and the oxen, and gave them to the Levites."
+    },
+    {
+      "verse": 7,
+      "line": "He gave two wagons and four oxen to the sons of Gershon, according to their service:"
+    },
+    {
+      "verse": 8,
+      "line": "and he gave four wagons and eight oxen to the sons of Merari, according to their service, under the direction of Ithamar the son of Aaron the priest."
+    },
+    {
+      "verse": 9,
+      "line": "But to the sons of Kohath he gave none, because the service of the sanctuary belonged to them; they carried it on their shoulders."
+    },
+    {
+      "verse": 10,
+      "line": "The princes gave offerings for the dedication of the altar in the day that it was anointed, even the princes gave their offerings before the altar."
+    },
+    {
+      "verse": 11,
+      "line": "Yahweh said to Moses, “They shall offer their offering, each prince on his day, for the dedication of the altar.”"
+    },
+    {
+      "verse": 12,
+      "line": "He who offered his offering the first day was Nahshon the son of Amminadab, of the tribe of Judah,"
+    },
+    {
+      "verse": 13,
+      "line": "and his offering was: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 14,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 15,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 16,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 17,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old. This was the offering of Nahshon the son of Amminadab."
+    },
+    {
+      "verse": 18,
+      "line": "On the second day Nethanel the son of Zuar, prince of Issachar, gave his offering."
+    },
+    {
+      "verse": 19,
+      "line": "He offered for his offering: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 20,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 21,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 22,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 23,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, five male lambs a year old. This was the offering of Nethanel the son of Zuar."
+    },
+    {
+      "verse": 24,
+      "line": "On the third day Eliab the son of Helon, prince of the children of Zebulun"
+    },
+    {
+      "verse": 25,
+      "line": "gave his offering: one silver platter, the weight of which was a hundred and thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 26,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 27,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 28,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 29,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old. This was the offering of Eliab the son of Helon."
+    },
+    {
+      "verse": 30,
+      "line": "On the fourth day Elizur the son of Shedeur, prince of the children of Reuben"
+    },
+    {
+      "verse": 31,
+      "line": "gave his offering: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 32,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 33,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 34,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 35,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old. This was the offering of Elizur the son of Shedeur."
+    },
+    {
+      "verse": 36,
+      "line": "On the fifth day Shelumiel the son of Zurishaddai, prince of the children of Simeon"
+    },
+    {
+      "verse": 37,
+      "line": "gave his offering: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 38,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 39,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 40,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 41,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old: this was the offering of Shelumiel the son of Zurishaddai."
+    },
+    {
+      "verse": 42,
+      "line": "On the sixth day, Eliasaph the son of Deuel, prince of the children of Gad"
+    },
+    {
+      "verse": 43,
+      "line": "gave his offering: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 44,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 45,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 46,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 47,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old. This was the offering of Eliasaph the son of Deuel."
+    },
+    {
+      "verse": 48,
+      "line": "On the seventh day Elishama the son of Ammihud, prince of the children of Ephraim"
+    },
+    {
+      "verse": 49,
+      "line": "gave his offering: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 50,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 51,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 52,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 53,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old. This was the offering of Elishama the son of Ammihud."
+    },
+    {
+      "verse": 54,
+      "line": "On the eighth day Gamaliel the son of Pedahzur, prince of the children of Manasseh"
+    },
+    {
+      "verse": 55,
+      "line": "gave his offering: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 56,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 57,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 58,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 59,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old. This was the offering of Gamaliel the son of Pedahzur."
+    },
+    {
+      "verse": 60,
+      "line": "On the ninth day Abidan the son of Gideoni, prince of the children of Benjamin"
+    },
+    {
+      "verse": 61,
+      "line": "gave his offering: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 62,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 63,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 64,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 65,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old. This was the offering of Abidan the son of Gideoni."
+    },
+    {
+      "verse": 66,
+      "line": "On the tenth day Ahiezer the son of Ammishaddai, prince of the children of Dan"
+    },
+    {
+      "verse": 67,
+      "line": "gave his offering: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 68,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 69,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 70,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 71,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old. This was the offering of Ahiezer the son of Ammishaddai."
+    },
+    {
+      "verse": 72,
+      "line": "On the eleventh day Pagiel the son of Ochran, prince of the children of Asher"
+    },
+    {
+      "verse": 73,
+      "line": "gave his offering: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 74,
+      "line": "one golden ladle of ten shekels, full of incense;"
+    },
+    {
+      "verse": 75,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 76,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 77,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old. This was the offering of Pagiel the son of Ochran."
+    },
+    {
+      "verse": 78,
+      "line": "On the twelfth day Ahira the son of Enan, prince of the children of Naphtali"
+    },
+    {
+      "verse": 79,
+      "line": "gave his offering: one silver platter, the weight of which was one hundred thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mixed with oil for a meal offering;"
+    },
+    {
+      "verse": 80,
+      "line": "one golden spoon of ten shekels, full of incense;"
+    },
+    {
+      "verse": 81,
+      "line": "one young bull, one ram, one male lamb a year old, for a burnt offering;"
+    },
+    {
+      "verse": 82,
+      "line": "one male goat for a sin offering;"
+    },
+    {
+      "verse": 83,
+      "line": "and for the sacrifice of peace offerings, two head of cattle, five rams, five male goats, and five male lambs a year old. This was the offering of Ahira the son of Enan."
+    },
+    {
+      "verse": 84,
+      "line": "This was the dedication of the altar, on the day when it was anointed, by the princes of Israel: twelve silver platters, twelve silver bowls, twelve golden ladles;"
+    },
+    {
+      "verse": 85,
+      "line": "each silver platter weighing one hundred thirty shekels, and each bowl seventy; all the silver of the vessels two thousand four hundred shekels, after the shekel of the sanctuary;"
+    },
+    {
+      "verse": 86,
+      "line": "the twelve golden ladles, full of incense, weighing ten shekels apiece, after the shekel of the sanctuary; all the gold of the ladles weighed one hundred twenty shekels;"
+    },
+    {
+      "verse": 87,
+      "line": "all the cattle for the burnt offering twelve bulls, the rams twelve, the male lambs a year old twelve, and their meal offering; and the male goats for a sin offering twelve;"
+    },
+    {
+      "verse": 88,
+      "line": "and all the cattle for the sacrifice of peace offerings twenty-four bulls, the rams sixty, the male goats sixty, the male lambs a year old sixty. This was the dedication of the altar, after it was anointed."
+    },
+    {
+      "verse": 89,
+      "line": "When Moses went into the Tent of Meeting to speak with Yahweh, he heard his voice speaking to him from above the mercy seat that was on the ark of the Testimony, from between the two cherubim: and he spoke to him."
+    }
+  ]
+}

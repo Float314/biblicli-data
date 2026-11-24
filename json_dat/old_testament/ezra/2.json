@@ -1,0 +1,287 @@
+{
+  "book": "Ezra",
+  "req_alias": "ezra",
+  "chapter": 2,
+  "contents": [
+    {
+      "verse": 1,
+      "line": "Now these are the children of the province, who went up out of the captivity of those who had been carried away, whom Nebuchadnezzar the king of Babylon had carried away to Babylon, and who returned to Jerusalem and Judah, everyone to his city;"
+    },
+    {
+      "verse": 2,
+      "line": "who came with Zerubbabel, Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mispar, Bigvai, Rehum, Baanah. The number of the men of the people of Israel:"
+    },
+    {
+      "verse": 3,
+      "line": "The children of Parosh, two thousand one hundred seventy-two."
+    },
+    {
+      "verse": 4,
+      "line": "The children of Shephatiah, three hundred seventy-two."
+    },
+    {
+      "verse": 5,
+      "line": "The children of Arah, seven hundred seventy-five."
+    },
+    {
+      "verse": 6,
+      "line": "The children of Pahathmoab, of the children of Jeshua and Joab, two thousand eight hundred twelve."
+    },
+    {
+      "verse": 7,
+      "line": "The children of Elam, one thousand two hundred fifty-four."
+    },
+    {
+      "verse": 8,
+      "line": "The children of Zattu, nine hundred forty-five."
+    },
+    {
+      "verse": 9,
+      "line": "The children of Zaccai, seven hundred sixty."
+    },
+    {
+      "verse": 10,
+      "line": "The children of Bani, six hundred forty-two."
+    },
+    {
+      "verse": 11,
+      "line": "The children of Bebai, six hundred twenty-three."
+    },
+    {
+      "verse": 12,
+      "line": "The children of Azgad, one thousand two hundred twenty-two."
+    },
+    {
+      "verse": 13,
+      "line": "The children of Adonikam, six hundred sixty-six."
+    },
+    {
+      "verse": 14,
+      "line": "The children of Bigvai, two thousand fifty-six."
+    },
+    {
+      "verse": 15,
+      "line": "The children of Adin, four hundred fifty-four."
+    },
+    {
+      "verse": 16,
+      "line": "The children of Ater, of Hezekiah, ninety-eight."
+    },
+    {
+      "verse": 17,
+      "line": "The children of Bezai, three hundred twenty-three."
+    },
+    {
+      "verse": 18,
+      "line": "The children of Jorah, one hundred twelve."
+    },
+    {
+      "verse": 19,
+      "line": "The children of Hashum, two hundred twenty-three."
+    },
+    {
+      "verse": 20,
+      "line": "The children of Gibbar, ninety-five."
+    },
+    {
+      "verse": 21,
+      "line": "The children of Bethlehem, one hundred twenty-three."
+    },
+    {
+      "verse": 22,
+      "line": "The men of Netophah, fifty-six."
+    },
+    {
+      "verse": 23,
+      "line": "The men of Anathoth, one hundred twenty-eight."
+    },
+    {
+      "verse": 24,
+      "line": "The children of Azmaveth, forty-two."
+    },
+    {
+      "verse": 25,
+      "line": "The children of Kiriath Arim, Chephirah, and Beeroth, seven hundred forty-three."
+    },
+    {
+      "verse": 26,
+      "line": "The children of Ramah and Geba, six hundred twenty-one."
+    },
+    {
+      "verse": 27,
+      "line": "The men of Michmas, one hundred twenty-two."
+    },
+    {
+      "verse": 28,
+      "line": "The men of Bethel and Ai, two hundred twenty-three."
+    },
+    {
+      "verse": 29,
+      "line": "The children of Nebo, fifty-two."
+    },
+    {
+      "verse": 30,
+      "line": "The children of Magbish, one hundred fifty-six."
+    },
+    {
+      "verse": 31,
+      "line": "The children of the other Elam, one thousand two hundred fifty-four."
+    },
+    {
+      "verse": 32,
+      "line": "The children of Harim, three hundred twenty."
+    },
+    {
+      "verse": 33,
+      "line": "The children of Lod, Hadid, and Ono, seven hundred twenty-five."
+    },
+    {
+      "verse": 34,
+      "line": "The children of Jericho, three hundred forty-five."
+    },
+    {
+      "verse": 35,
+      "line": "The children of Senaah, three thousand six hundred thirty."
+    },
+    {
+      "verse": 36,
+      "line": "The priests: the children of Jedaiah, of the house of Jeshua, nine hundred seventy-three."
+    },
+    {
+      "verse": 37,
+      "line": "The children of Immer, one thousand fifty-two."
+    },
+    {
+      "verse": 38,
+      "line": "The children of Pashhur, one thousand two hundred forty-seven."
+    },
+    {
+      "verse": 39,
+      "line": "The children of Harim, one thousand seventeen."
+    },
+    {
+      "verse": 40,
+      "line": "The Levites: the children of Jeshua and Kadmiel, of the children of Hodaviah, seventy-four."
+    },
+    {
+      "verse": 41,
+      "line": "The singers: the children of Asaph, one hundred twenty-eight."
+    },
+    {
+      "verse": 42,
+      "line": "The children of the porters: the children of Shallum, the children of Ater, the children of Talmon, the children of Akkub, the children of Hatita, the children of Shobai, in all one hundred thirty-nine."
+    },
+    {
+      "verse": 43,
+      "line": "The Nethinim: the children of Ziha, the children of Hasupha, the children of Tabbaoth,"
+    },
+    {
+      "verse": 44,
+      "line": "the children of Keros, the children of Siaha, the children of Padon,"
+    },
+    {
+      "verse": 45,
+      "line": "the children of Lebanah, the children of Hagabah, the children of Akkub,"
+    },
+    {
+      "verse": 46,
+      "line": "the children of Hagab, the children of Shamlai, the children of Hanan,"
+    },
+    {
+      "verse": 47,
+      "line": "the children of Giddel, the children of Gahar, the children of Reaiah,"
+    },
+    {
+      "verse": 48,
+      "line": "the children of Rezin, the children of Nekoda, the children of Gazzam,"
+    },
+    {
+      "verse": 49,
+      "line": "the children of Uzza, the children of Paseah, the children of Besai,"
+    },
+    {
+      "verse": 50,
+      "line": "the children of Asnah, the children of Meunim, the children of Nephisim,"
+    },
+    {
+      "verse": 51,
+      "line": "the children of Bakbuk, the children of Hakupha, the children of Harhur,"
+    },
+    {
+      "verse": 52,
+      "line": "the children of Bazluth, the children of Mehida, the children of Harsha,"
+    },
+    {
+      "verse": 53,
+      "line": "the children of Barkos, the children of Sisera, the children of Temah,"
+    },
+    {
+      "verse": 54,
+      "line": "the children of Neziah, the children of Hatipha."
+    },
+    {
+      "verse": 55,
+      "line": "The children of Solomon’s servants: the children of Sotai, the children of Hassophereth, the children of Peruda,"
+    },
+    {
+      "verse": 56,
+      "line": "the children of Jaalah, the children of Darkon, the children of Giddel,"
+    },
+    {
+      "verse": 57,
+      "line": "the children of Shephatiah, the children of Hattil, the children of Pochereth Hazzebaim, the children of Ami."
+    },
+    {
+      "verse": 58,
+      "line": "All the Nethinim, and the children of Solomon’s servants, were three hundred ninety-two."
+    },
+    {
+      "verse": 59,
+      "line": "These were those who went up from Tel Melah, Tel Harsha, Cherub, Addan, and Immer; but they could not show their fathers’ houses, and their seed, whether they were of Israel:"
+    },
+    {
+      "verse": 60,
+      "line": "the children of Delaiah, the children of Tobiah, the children of Nekoda, six hundred fifty-two."
+    },
+    {
+      "verse": 61,
+      "line": "Of the children of the priests: the children of Habaiah, the children of Hakkoz, the children of Barzillai, who took a wife of the daughters of Barzillai the Gileadite, and was called after their name."
+    },
+    {
+      "verse": 62,
+      "line": "These sought their place among those who were registered by genealogy, but they were not found: therefore were they deemed polluted and put from the priesthood."
+    },
+    {
+      "verse": 63,
+      "line": "The governor said to them, that they should not eat of the most holy things, until there stood up a priest with Urim and with Thummim."
+    },
+    {
+      "verse": 64,
+      "line": "The whole assembly together was forty-two thousand three hundred sixty,"
+    },
+    {
+      "verse": 65,
+      "line": "besides their male servants and their female servants, of whom there were seven thousand three hundred thirty-seven: and they had two hundred singing men and singing women."
+    },
+    {
+      "verse": 66,
+      "line": "Their horses were seven hundred thirty-six; their mules, two hundred forty-five;"
+    },
+    {
+      "verse": 67,
+      "line": "their camels, four hundred thirty-five; their donkeys, six thousand seven hundred and twenty."
+    },
+    {
+      "verse": 68,
+      "line": "Some of the heads of fathers’ households, when they came to the house of Yahweh which is in Jerusalem, offered willingly for the house of God to set it up in its place:"
+    },
+    {
+      "verse": 69,
+      "line": "they gave after their ability into the treasury of the work sixty-one thousand darics of gold, and five thousand minas of silver, and one hundred priests’ garments."
+    },
+    {
+      "verse": 70,
+      "line": "So the priests, and the Levites, and some of the people, and the singers, and the porters, and the Nethinim, lived in their cities, and all Israel in their cities."
+    }
+  ]
+}

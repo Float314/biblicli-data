@@ -1,0 +1,223 @@
+{
+  "book": "1 Chronicles",
+  "req_alias": "1-chronicles",
+  "chapter": 1,
+  "contents": [
+    {
+      "verse": 1,
+      "line": "Adam, Seth, Enosh,"
+    },
+    {
+      "verse": 2,
+      "line": "Kenan, Mahalalel, Jared,"
+    },
+    {
+      "verse": 3,
+      "line": "Enoch, Methuselah, Lamech,"
+    },
+    {
+      "verse": 4,
+      "line": "Noah, Shem, Ham, and Japheth."
+    },
+    {
+      "verse": 5,
+      "line": "The sons of Japheth: Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras."
+    },
+    {
+      "verse": 6,
+      "line": "The sons of Gomer: Ashkenaz, and Diphath, and Togarmah."
+    },
+    {
+      "verse": 7,
+      "line": "The sons of Javan: Elishah, and Tarshish, Kittim, and Rodanim."
+    },
+    {
+      "verse": 8,
+      "line": "The sons of Ham: Cush, and Mizraim, Put, and Canaan."
+    },
+    {
+      "verse": 9,
+      "line": "The sons of Cush: Seba, and Havilah, and Sabta, and Raama, and Sabteca. The sons of Raamah: Sheba, and Dedan."
+    },
+    {
+      "verse": 10,
+      "line": "Cush became the father of Nimrod; he began to be a mighty one in the earth."
+    },
+    {
+      "verse": 11,
+      "line": "Mizraim became the father of Ludim, and Anamim, and Lehabim, and Naphtuhim,"
+    },
+    {
+      "verse": 12,
+      "line": "and Pathrusim, and Casluhim (where the Philistines came from), and Caphtorim."
+    },
+    {
+      "verse": 13,
+      "line": "Canaan became the father of Sidon his firstborn, and Heth,"
+    },
+    {
+      "verse": 14,
+      "line": "and the Jebusite, and the Amorite, and the Girgashite,"
+    },
+    {
+      "verse": 15,
+      "line": "and the Hivite, and the Arkite, and the Sinite,"
+    },
+    {
+      "verse": 16,
+      "line": "and the Arvadite, and the Zemarite, and the Hamathite."
+    },
+    {
+      "verse": 17,
+      "line": "The sons of Shem: Elam, and Asshur, and Arpachshad, and Lud, and Aram, and Uz, and Hul, and Gether, and Meshech."
+    },
+    {
+      "verse": 18,
+      "line": "Arpachshad became the father of Shelah, and Shelah became the father of Eber."
+    },
+    {
+      "verse": 19,
+      "line": "To Eber were born two sons: the name of the one was Peleg; for in his days the earth was divided; and his brother’s name was Joktan."
+    },
+    {
+      "verse": 20,
+      "line": "Joktan became the father of Almodad, and Sheleph, and Hazarmaveth, and Jerah,"
+    },
+    {
+      "verse": 21,
+      "line": "and Hadoram, and Uzal, and Diklah,"
+    },
+    {
+      "verse": 22,
+      "line": "and Ebal, and Abimael, and Sheba,"
+    },
+    {
+      "verse": 23,
+      "line": "and Ophir, and Havilah, and Jobab. All these were the sons of Joktan."
+    },
+    {
+      "verse": 24,
+      "line": "Shem, Arpachshad, Shelah,"
+    },
+    {
+      "verse": 25,
+      "line": "Eber, Peleg, Reu,"
+    },
+    {
+      "verse": 26,
+      "line": "Serug, Nahor, Terah,"
+    },
+    {
+      "verse": 27,
+      "line": "Abram (the same is Abraham)."
+    },
+    {
+      "verse": 28,
+      "line": "The sons of Abraham: Isaac, and Ishmael."
+    },
+    {
+      "verse": 29,
+      "line": "These are their generations: the firstborn of Ishmael, Nebaioth; then Kedar, and Adbeel, and Mibsam,"
+    },
+    {
+      "verse": 30,
+      "line": "Mishma, and Dumah, Massa, Hadad, and Tema,"
+    },
+    {
+      "verse": 31,
+      "line": "Jetur, Naphish, and Kedemah. These are the sons of Ishmael."
+    },
+    {
+      "verse": 32,
+      "line": "The sons of Keturah, Abraham’s concubine: she bore Zimran, and Jokshan, and Medan, and Midian, and Ishbak, and Shuah. The sons of Jokshan: Sheba, and Dedan."
+    },
+    {
+      "verse": 33,
+      "line": "The sons of Midian: Ephah, and Epher, and Hanoch, and Abida, and Eldaah. All these were the sons of Keturah."
+    },
+    {
+      "verse": 34,
+      "line": "Abraham became the father of Isaac. The sons of Isaac: Esau, and Israel."
+    },
+    {
+      "verse": 35,
+      "line": "The sons of Esau: Eliphaz, Reuel, and Jeush, and Jalam, and Korah."
+    },
+    {
+      "verse": 36,
+      "line": "The sons of Eliphaz: Teman, and Omar, Zephi, and Gatam, Kenaz, and Timna, and Amalek."
+    },
+    {
+      "verse": 37,
+      "line": "The sons of Reuel: Nahath, Zerah, Shammah, and Mizzah."
+    },
+    {
+      "verse": 38,
+      "line": "The sons of Seir: Lotan, and Shobal, and Zibeon, and Anah, and Dishon, and Ezer, and Dishan."
+    },
+    {
+      "verse": 39,
+      "line": "The sons of Lotan: Hori, and Homam; and Timna was Lotan’s sister."
+    },
+    {
+      "verse": 40,
+      "line": "The sons of Shobal: Alian, and Manahath, and Ebal, Shephi, and Onam. The sons of Zibeon: Aiah, and Anah."
+    },
+    {
+      "verse": 41,
+      "line": "The sons of Anah: Dishon. The sons of Dishon: Hamran, and Eshban, and Ithran, and Cheran."
+    },
+    {
+      "verse": 42,
+      "line": "The sons of Ezer: Bilhan, and Zaavan, Jaakan. The sons of Dishan: Uz, and Aran."
+    },
+    {
+      "verse": 43,
+      "line": "Now these are the kings who reigned in the land of Edom, before there reigned any king over the children of Israel: Bela the son of Beor; and the name of his city was Dinhabah."
+    },
+    {
+      "verse": 44,
+      "line": "Bela died, and Jobab the son of Zerah of Bozrah reigned in his place."
+    },
+    {
+      "verse": 45,
+      "line": "Jobab died, and Husham of the land of the Temanites reigned in his place."
+    },
+    {
+      "verse": 46,
+      "line": "Husham died, and Hadad the son of Bedad, who struck Midian in the field of Moab, reigned in his place; and the name of his city was Avith."
+    },
+    {
+      "verse": 47,
+      "line": "Hadad died, and Samlah of Masrekah reigned in his place."
+    },
+    {
+      "verse": 48,
+      "line": "Samlah died, and Shaul of Rehoboth by the River reigned in his place."
+    },
+    {
+      "verse": 49,
+      "line": "Shaul died, and Baal Hanan the son of Achbor reigned in his place."
+    },
+    {
+      "verse": 50,
+      "line": "Baal Hanan died, and Hadad reigned in his place; and the name of his city was Pai: and his wife’s name was Mehetabel, the daughter of Matred, the daughter of Mezahab."
+    },
+    {
+      "verse": 51,
+      "line": "Hadad died. The chiefs of Edom were: chief Timna, chief Aliah, chief Jetheth,"
+    },
+    {
+      "verse": 52,
+      "line": "chief Oholibamah, chief Elah, chief Pinon,"
+    },
+    {
+      "verse": 53,
+      "line": "chief Kenaz, chief Teman, chief Mibzar,"
+    },
+    {
+      "verse": 54,
+      "line": "chief Magdiel, chief Iram. These are the chiefs of Edom."
+    }
+  ]
+}

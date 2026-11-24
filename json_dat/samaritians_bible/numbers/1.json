@@ -1,0 +1,223 @@
+{
+  "book": "Numbers",
+  "req_alias": "numbers",
+  "chapter": 1,
+  "contents": [
+    {
+      "verse": 1,
+      "line": "Yahweh spoke to Moses in the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt, saying,"
+    },
+    {
+      "verse": 2,
+      "line": "“Take a census of all the congregation of the children of Israel, by their families, by their fathers’ houses, according to the number of the names, every male, one by one;"
+    },
+    {
+      "verse": 3,
+      "line": "from twenty years old and upward, all who are able to go out to war in Israel. You and Aaron shall number them by their divisions."
+    },
+    {
+      "verse": 4,
+      "line": "With you there shall be a man of every tribe; everyone head of his fathers’ house."
+    },
+    {
+      "verse": 5,
+      "line": "These are the names of the men who shall stand with you: Of Reuben: Elizur the son of Shedeur."
+    },
+    {
+      "verse": 6,
+      "line": "Of Simeon: Shelumiel the son of Zurishaddai."
+    },
+    {
+      "verse": 7,
+      "line": "Of Judah: Nahshon the son of Amminadab."
+    },
+    {
+      "verse": 8,
+      "line": "Of Issachar: Nethanel the son of Zuar."
+    },
+    {
+      "verse": 9,
+      "line": "Of Zebulun: Eliab the son of Helon."
+    },
+    {
+      "verse": 10,
+      "line": "Of the children of Joseph: Of Ephraim: Elishama the son of Ammihud. Of Manasseh: Gamaliel the son of Pedahzur."
+    },
+    {
+      "verse": 11,
+      "line": "Of Benjamin: Abidan the son of Gideoni."
+    },
+    {
+      "verse": 12,
+      "line": "Of Dan: Ahiezer the son of Ammishaddai."
+    },
+    {
+      "verse": 13,
+      "line": "Of Asher: Pagiel the son of Ochran."
+    },
+    {
+      "verse": 14,
+      "line": "Of Gad: Eliasaph the son of Deuel."
+    },
+    {
+      "verse": 15,
+      "line": "Of Naphtali: Ahira the son of Enan.”"
+    },
+    {
+      "verse": 16,
+      "line": "These are those who were called of the congregation, the princes of the tribes of their fathers; they were the heads of the thousands of Israel."
+    },
+    {
+      "verse": 17,
+      "line": "Moses and Aaron took these men who are mentioned by name."
+    },
+    {
+      "verse": 18,
+      "line": "They assembled all the congregation together on the first day of the second month; and they declared their ancestry by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, one by one."
+    },
+    {
+      "verse": 19,
+      "line": "As Yahweh commanded Moses, so he numbered them in the wilderness of Sinai."
+    },
+    {
+      "verse": 20,
+      "line": "The children of Reuben, Israel’s firstborn, their generations, by their families, by their fathers’ houses, according to the number of the names, one by one, every male from twenty years old and upward, all who were able to go out to war;"
+    },
+    {
+      "verse": 21,
+      "line": "those who were numbered of them, of the tribe of Reuben, were forty-six thousand five hundred."
+    },
+    {
+      "verse": 22,
+      "line": "Of the children of Simeon, their generations, by their families, by their fathers’ houses, those who were numbered of it, according to the number of the names, one by one, every male from twenty years old and upward, all who were able to go out to war;"
+    },
+    {
+      "verse": 23,
+      "line": "those who were numbered of them, of the tribe of Simeon, were fifty-nine thousand three hundred."
+    },
+    {
+      "verse": 24,
+      "line": "Of the children of Gad, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;"
+    },
+    {
+      "verse": 25,
+      "line": "those who were numbered of them, of the tribe of Gad, were forty-five thousand six hundred fifty."
+    },
+    {
+      "verse": 26,
+      "line": "Of the children of Judah, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;"
+    },
+    {
+      "verse": 27,
+      "line": "those who were numbered of them, of the tribe of Judah, were sixty-four thousand six hundred."
+    },
+    {
+      "verse": 28,
+      "line": "Of the children of Issachar, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;"
+    },
+    {
+      "verse": 29,
+      "line": "those who were numbered of them, of the tribe of Issachar, were fifty-four thousand four hundred."
+    },
+    {
+      "verse": 30,
+      "line": "Of the children of Zebulun, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;"
+    },
+    {
+      "verse": 31,
+      "line": "those who were numbered of them, of the tribe of Zebulun, were fifty-seven thousand four hundred."
+    },
+    {
+      "verse": 32,
+      "line": "Of the children of Joseph, of the children of Ephraim, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;"
+    },
+    {
+      "verse": 33,
+      "line": "those who were numbered of them, of the tribe of Ephraim, were forty thousand five hundred."
+    },
+    {
+      "verse": 34,
+      "line": "Of the children of Manasseh, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;"
+    },
+    {
+      "verse": 35,
+      "line": "those who were numbered of them, of the tribe of Manasseh, were thirty-two thousand two hundred."
+    },
+    {
+      "verse": 36,
+      "line": "Of the children of Benjamin, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go out to war;"
+    },
+    {
+      "verse": 37,
+      "line": "those who were numbered of them, of the tribe of Benjamin, were thirty-five thousand four hundred."
+    },
+    {
+      "verse": 38,
+      "line": "Of the children of Dan, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go forth to war;"
+    },
+    {
+      "verse": 39,
+      "line": "those who were numbered of them, of the tribe of Dan, were sixty-two thousand seven hundred."
+    },
+    {
+      "verse": 40,
+      "line": "Of the children of Asher, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go forth to war;"
+    },
+    {
+      "verse": 41,
+      "line": "those who were numbered of them, of the tribe of Asher, were forty-one thousand five hundred."
+    },
+    {
+      "verse": 42,
+      "line": "Of the children of Naphtali, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who were able to go forth to war;"
+    },
+    {
+      "verse": 43,
+      "line": "those who were numbered of them, of the tribe of Naphtali, were fifty-three thousand four hundred."
+    },
+    {
+      "verse": 44,
+      "line": "These are those who were numbered, whom Moses and Aaron numbered, and the princes of Israel, being twelve men: they were each one for his fathers’ house."
+    },
+    {
+      "verse": 45,
+      "line": "So all those who were numbered of the children of Israel by their fathers’ houses, from twenty years old and upward, all who were able to go out to war in Israel;"
+    },
+    {
+      "verse": 46,
+      "line": "even all those who were numbered were six hundred three thousand five hundred fifty."
+    },
+    {
+      "verse": 47,
+      "line": "But the Levites after the tribe of their fathers were not numbered among them."
+    },
+    {
+      "verse": 48,
+      "line": "For Yahweh spoke to Moses, saying,"
+    },
+    {
+      "verse": 49,
+      "line": "“Only the tribe of Levi you shall not number, neither shall you take a census of them among the children of Israel;"
+    },
+    {
+      "verse": 50,
+      "line": "but appoint the Levites over the Tabernacle of the Testimony, and over all its furnishings, and over all that belongs to it. They shall carry the tabernacle, and all its furnishings; and they shall take care of it, and shall encamp around it."
+    },
+    {
+      "verse": 51,
+      "line": "When the tabernacle is to move, the Levites shall take it down; and when the tabernacle is to be set up, the Levites shall set it up. The stranger who comes near shall be put to death."
+    },
+    {
+      "verse": 52,
+      "line": "The children of Israel shall pitch their tents, every man by his own camp, and every man by his own standard, according to their divisions."
+    },
+    {
+      "verse": 53,
+      "line": "But the Levites shall encamp around the Tabernacle of the Testimony, that there may be no wrath on the congregation of the children of Israel: and the Levites shall be responsible for the Tabernacle of the Testimony.”"
+    },
+    {
+      "verse": 54,
+      "line": "Thus the children of Israel did. According to all that Yahweh commanded Moses, so they did."
+    }
+  ]
+}
